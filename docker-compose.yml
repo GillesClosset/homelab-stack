@@ -165,6 +165,9 @@ services:
       # update and the nightly sync). Kept in .env only, never in a file in git.
       # Empty = the extractor refuses to run, so Live update and the nightly fail.
       - FINARY_SHARING_LINK_ID=${FINARY_SHARING_LINK_ID:-}
+      # Security code of that sharing link, sent as access_code on every API call.
+      # Finary made it mandatory around 2026-11-27 (401 without it). .env only.
+      - FINARY_SHARING_LINK_CODE=${FINARY_SHARING_LINK_CODE:-}
     depends_on:
       appdb:
         condition: service_healthy
