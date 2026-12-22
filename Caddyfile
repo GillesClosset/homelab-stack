@@ -58,9 +58,6 @@
 # http://{$NEO4J_HOSTNAME} {
 #     reverse_proxy neo4j:7474
 # }
- {$NEO4J_HOSTNAME} {
-     reverse_proxy neo4j:7474
- }
 import /etc/caddy/addons/*.conf
 
 # Portainer
