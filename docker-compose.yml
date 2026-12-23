@@ -92,7 +92,6 @@ services:
       - SECRET_KEY=${FINANCE_SECRET_KEY}
       - APP_PASSWORD=${FINANCE_APP_PASSWORD}
       - GEMINI_API_KEY=${GEMINI_API_KEY}
-      - COHERE_API_KEY=${COHERE_API_KEY}
       - MISTRAL_API_KEY=${MISTRAL_API_KEY}
       - PERPLEXITY_API_KEY=${PERPLEXITY_API_KEY}
       - PROFILE_DATA_DIR=/app/data
@@ -122,7 +121,6 @@ services:
 #      - ./Finance_dashboard/backend:/app # optional, only if you want live code on server
       - /home/gilles/wealth_scraper:/wealth_scraper
       - ./Finance_dashboard/backend/data:/app/data     # user profile (summary + full) + other data files
-      - ./shared:/data/shared                          # shared folder for RAG ingestion
 
   finance_frontend:
     restart: unless-stopped
