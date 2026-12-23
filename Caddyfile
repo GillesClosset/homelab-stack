@@ -49,15 +49,6 @@
     reverse_proxy kong:8000
 }
 
-# # Serve Neo4j Browser over HTTP (no auto-HTTPS)
-# http://neo4j.chezgilles.ovh {
-#     reverse_proxy neo4j:7474
-# }
-
-# Or keep your existing domain but force HTTP
-# http://{$NEO4J_HOSTNAME} {
-#     reverse_proxy neo4j:7474
-# }
 import /etc/caddy/addons/*.conf
 
 # Portainer
