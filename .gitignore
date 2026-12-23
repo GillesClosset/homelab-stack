@@ -22,3 +22,5 @@ docker-compose.yml.backup
 docker-compose.yml.save
 finance_schema.dump
 backups/*.dump
+# Private runbooks: kept on the host only.
+docs/cloudflare-tunnel-migration.md
