@@ -102,10 +102,10 @@ finance.chezgilles.ovh {
             header_up X-Forwarded-Proto {scheme}
         }
 
-        # Legacy assistant path: Open WebUI was removed from the runtime.
-        # Redirect old finance links to the native assistant route.
-        redir /open-webui /assistant 308
-        redir /open-webui/* /assistant 308
+        # Legacy assistant paths: Open WebUI and the in-app assistant are retired
+        # (Lot AR, 2026-12-23). Old links land on the market brief.
+        redir /open-webui /market 308
+        redir /open-webui/* /market 308
 
         # Everything else goes to frontend (nginx serving React build)
         reverse_proxy finance_frontend:80

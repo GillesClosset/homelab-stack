@@ -11,6 +11,7 @@ searxng/settings.yml
 searxng/uwsgi*
 .opencode/
 Finance_dashboard/
+Finance_dashboard-*/
 docker-compose.override.yml
 n8n/fiches/
 neo4j-certs/
