@@ -92,6 +92,9 @@ services:
       - SECRET_KEY=${FINANCE_SECRET_KEY}
       - APP_PASSWORD=${FINANCE_APP_PASSWORD}
       - GEMINI_API_KEY=${GEMINI_API_KEY}
+      # Optional key for the advisors' YouTube tool only (a free-tier project).
+      # Empty = the tool uses GEMINI_API_KEY.
+      - YOUTUBE_GEMINI_API_KEY=${YOUTUBE_GEMINI_API_KEY:-}
       - MISTRAL_API_KEY=${MISTRAL_API_KEY}
       - PERPLEXITY_API_KEY=${PERPLEXITY_API_KEY}
       - PROFILE_DATA_DIR=/app/data
